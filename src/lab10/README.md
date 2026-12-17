@@ -96,8 +96,8 @@ python -m src.lab10.bench
 <img width="815" height="216" alt="img03" src="https://github.com/user-attachments/assets/6ef4f3da-ac50-4746-b74d-02a1128ec1c4" />
 
 
-|Операция| n |list (с) |	deque | связный список (с)| Ускорение|
-|---|---|---|---|---|---|
+|Операция| n |list (с) |	deque /связный список (с)| Ускорение|
+|---|---|---|---|---|
 |pop(0) / popleft() |	10 000	|0.006073 |	0.000287	| 21.17×|
 |pop(0) / popleft()	| 100 000 |	0.972487	| 0.004692	|207.28×|
 |insert(0, x) / ll_prepend | 10 000	| 0.017931	| 0.002208	|8.12×|
